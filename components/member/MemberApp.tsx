@@ -330,7 +330,7 @@ function ExerciseCard({
                       : `${buttonLabel} for ${exercise.name} set ${setIndex + 1}`
                   }
                   className={cn(
-                    "inline-flex h-8 w-full items-center justify-center gap-1 rounded-lg px-1 text-[8px] font-extrabold uppercase tracking-[0.04em] transition active:scale-95",
+                    "inline-flex h-8 w-full items-center justify-center gap-1 whitespace-nowrap rounded-lg px-1 text-[8px] font-extrabold uppercase tracking-[0.04em] transition active:scale-95",
                     log.done
                       ? "bg-emerald-400/15 text-emerald-300 ring-1 ring-inset ring-emerald-400/30 hover:bg-emerald-400/20"
                       : "bg-emerald-400 text-zinc-950 shadow-[0_8px_18px_-10px_rgba(52,211,153,0.9)] hover:bg-emerald-300",
